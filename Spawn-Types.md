@@ -27,3 +27,5 @@ Script call showing completing the objective
 
 # PhysicsScripted
 Same as Scripted currently. Attempting to add some better placement as it's a physics object.
+
+> ["1_Undaunted_firebrandwinecrate","Undaunted.esp",80942,"PhysicsScripted"]
