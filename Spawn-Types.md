@@ -6,6 +6,11 @@ Bread and butter. This summons either a levelled list or actor with the given fo
 A supposedly friendly npc/creature that is placed to help the player. Doesn't force unfriendly characters to be friendly. Has no bearing on bounty completion and are removed when bounty ends
 >  ["DLC1EncHunterTemplate","Dawnguard.esm",13167,"Ally"],
 
+# Placer
+A entry for placing non-npcs, this is an npc which disables and deletes itself instantly. Use before a bounty decoration or Scripted to prevent items spawning on enemies or allies.
+
+> ["01_Undaunted_InvisibleNPC","Undaunted.esp",309411,"Placer"],
+
 # BountyDecoration
 A decoration which is just there to look pretty. Has no bearing on bounty completion. 
 BountyDecorations are placed in the location of the last placed Enemy/Ally/Placer. This helps placement as NPC's spawn on a navmesh.
@@ -34,7 +39,4 @@ Entrance to a Microdungeon marked as complete when the player uses any Microdung
 
      ["1_Undaunted_DwemerRuins_Enterance","Undaunted.esp",475922,"ScriptedDoor","DLC01/Dungeons/Dwemer/Animated/DweSpecialForge01/DweSpecialForge01.nif"]
 
-# Placer
-A entry for placing non-npcs, this is an npc which disables and deletes itself instantly. use before a bounty decoration or Scripted to prevent items spawning on enemies or allies.
 
-> ["01_Undaunted_InvisibleNPC","Undaunted.esp",309411,"Placer"],
