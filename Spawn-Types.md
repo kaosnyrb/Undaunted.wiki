@@ -25,7 +25,7 @@ Script call showing completing the objective
 
 > SetGroupMemberComplete(self as objectReference)
 
-# PhysicsScripted
-Same as Scripted currently. Attempting to add some better placement as it's a physics object.
+# ScriptedDoor
+Entrance to a Microdungeon marked as complete when the player uses any Microdungeon exit
 
-> ["1_Undaunted_firebrandwinecrate","Undaunted.esp",80942,"PhysicsScripted"]
+     ["1_Undaunted_DwemerRuins_Enterance","Undaunted.esp",475922,"ScriptedDoor","DLC01/Dungeons/Dwemer/Animated/DweSpecialForge01/DweSpecialForge01.nif"]
