@@ -18,10 +18,10 @@ BountyDecorations are placed in the location of the last placed Enemy/Ally/Place
 If a model is defined the mesh of the object will be replaced with the referenced mesh
 
 No Mesh
-> ["Gate Outside","Undaunted.esp",13206,"BountyDecoration"]
+> ["1_Undaunted_OblivionGate","Undaunted.esp",13206,"BountyDecoration"]
 
 Mesh
-> ["1_Undaunted_DestructObjectiveMagic_01","Undaunted.esp",80946,"Scripted","Dungeons/Nordic/RuinsDragonStatue01.nif"]
+> ["1_Undaunted_OblivionGate","Undaunted.esp",13206,"BountyDecoration","clutter/quest/dbbrokencart01.nif"],
 
 # SpawnEffect
 A Explosion (magic effect) that is played during the start of a bounty. Has no bearing on bounty completion. 
