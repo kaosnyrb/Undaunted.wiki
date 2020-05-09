@@ -10,14 +10,16 @@ Bounties are nested json arrays, it is suggested to use an application that unde
 
 
 ## Example Bounty:
+```json
+[   
+   [   
+      ["Disable a Dwemer Power Conduit","Skyrim.esm",0,0],   
+      ["LCharDwarvenAutomaton","Skyrim.esm",124803,"Enemy"], 
+  ["1_Undaunted_DestructObjectiveMagic_01","Undaunted.esp",80946,"Scripted","DLC02/Dungeons/Dwemer/Rubble/DLC2DweRubbleColumn01.nif"]    
+   ]   
+]   
+```
 
-[   
-[   
-["Disable a Dwemer Power Conduit","Skyrim.esm",0,0],   
-["LCharDwarvenAutomaton","Skyrim.esm",124803,"Enemy"],   
-["1_Undaunted_DestructObjectiveMagic_01","Undaunted.esp",80946,"Scripted","DLC02/Dungeons/Dwemer/Rubble/DLC2DweRubbleColumn01.nif"]    
-]   
-]   
 
 The first line in any Undaunted bounty is the header record. If contains the Quest text that should be displayed, the mod that must be loaded for the bounty to work, the minimum level that the player must be to see the bounty and the maximum level the bounty can spawn at.
 Generally if you are used level list enemies you'll want to leave the level requirements at 0,0.
