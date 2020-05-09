@@ -15,7 +15,8 @@ Bounties are nested json arrays, it is suggested to use an application that unde
    [   
       ["Disable a Dwemer Power Conduit","Skyrim.esm",0,0],   
       ["LCharDwarvenAutomaton","Skyrim.esm",124803,"Enemy"], 
-  ["1_Undaunted_DestructObjectiveMagic_01","Undaunted.esp",80946,"Scripted","DLC02/Dungeons/Dwemer/Rubble/DLC2DweRubbleColumn01.nif"]    
+      ["1_Undaunted_DestructObjectiveMagic_01","Undaunted.esp",80946,
+       "Scripted","DLC02/Dungeons/Dwemer/Rubble/DLC2DweRubbleColumn01.nif"]    
    ]   
 ]   
 ```
