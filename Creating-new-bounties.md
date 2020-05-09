@@ -19,7 +19,7 @@ Bounties are nested json arrays, it is suggested to use an application that unde
 ]   
 ]   
 
-The first line in any Undaunted bounty is the header record. If contains the Quest text that should be disabled, the mod that must be loaded for the bounty to work, the minimum level that the player must be to see the bounty and the maximum level the bounty can spawn at.
+The first line in any Undaunted bounty is the header record. If contains the Quest text that should be displayed, the mod that must be loaded for the bounty to work, the minimum level that the player must be to see the bounty and the maximum level the bounty can spawn at.
 Generally if you are used level list enemies you'll want to leave the level requirements at 0,0.
 
 The second line represents an enemy to spawn when the player gets close enough to the bounty. 
