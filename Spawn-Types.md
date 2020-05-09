@@ -34,8 +34,14 @@ A Explosion (magic effect) that is played during the start of a bounty. Has no b
 # Scripted
 Any object. The object is expected to have a script which will tell Undaunted when the objective has been completed.
 Similar to the BountyDecoration it is placed in the location of the last placed NPC.
-Bounty will not complete until a script passes the object reference of the item spawned to SetGroupMemberComplete
+Bounty will not complete until a script passes the object reference of the item spawned to SetGroupMemberComplete.
+Also supports Mesh changing
+
+No Mesh Change
 > ["1_Undaunted_DestructObjectiveBarricade","Undaunted.esp",80945,"Scripted"]
+
+Mesh Change
+> ["1_Undaunted_DestructObjective_01","Undaunted.esp",80945,"Scripted","architecture/tents/smallnordictent01.nif"],
 
 Script call showing completing the objective
 
