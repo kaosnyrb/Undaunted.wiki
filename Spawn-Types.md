@@ -15,7 +15,7 @@ A entry for placing non-npcs, this is an npc which disables and deletes itself i
 A decoration which is just there to look pretty. Has no bearing on bounty completion. 
 BountyDecorations are placed in the location of the last placed Enemy/Ally/Placer. This helps placement as NPC's spawn on a navmesh.
 
-If a model is defined the mesh of the object will be replaced with the referenced mesh
+If a model is defined the mesh of the object will be replaced with the referenced mesh. Meshes just need to be accessible by the engine, they don't need to be in use in any mod.
 
 No Mesh
 > ["1_Undaunted_OblivionGate","Undaunted.esp",13206,"BountyDecoration"]
