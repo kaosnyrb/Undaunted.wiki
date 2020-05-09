@@ -8,7 +8,7 @@ A supposedly friendly npc/creature that is placed to help the player. Doesn't fo
 
 # BountyDecoration
 A decoration which is just there to look pretty. Has no bearing on bounty completion. 
-BountyDecorations are placed in the location of the last placed Enemy. This helps placement as Enemies spawn on a navmesh.
+BountyDecorations are placed in the location of the last placed Enemy/Ally/Placer. This helps placement as NPC's spawn on a navmesh.
 > ["Gate Outside","Undaunted.esp",13206,"BountyDecoration"]
 
 # SpawnEffect
@@ -21,7 +21,7 @@ A Explosion (magic effect) that is played during the start of a bounty. Has no b
 
 # Scripted
 Any object. The object is expected to have a script which will tell Undaunted when the objective has been completed.
-Similar to the BountyDecoration it is placed in the location of the last placed Enemy.
+Similar to the BountyDecoration it is placed in the location of the last placed NPC.
 Bounty will not complete until a script passes the object reference of the item spawned to SetGroupMemberComplete
 > ["1_Undaunted_DestructObjectiveBarricade","Undaunted.esp",80945,"Scripted"]
 
