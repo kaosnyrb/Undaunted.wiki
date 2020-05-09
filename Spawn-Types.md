@@ -2,6 +2,10 @@
 Bread and butter. This summons either a levelled list or actor with the given form id's. It checks that they are dead to mark the objective as complete.
 > ["LCharBanditMeleeAny","Skyrim.esm",253645,"Enemy"]
 
+# Ally
+A supposedly friendly npc/creature that is placed to help the player. Doesn't force unfriendly characters to be friendly. Has no bearing on bounty completion and are removed when bounty ends
+>  ["DLC1EncHunterTemplate","Dawnguard.esm",13167,"Ally"],
+
 # BountyDecoration
 A decoration which is just there to look pretty. Has no bearing on bounty completion. 
 BountyDecorations are placed in the location of the last placed Enemy. This helps placement as Enemies spawn on a navmesh.
@@ -29,3 +33,8 @@ Script call showing completing the objective
 Entrance to a Microdungeon marked as complete when the player uses any Microdungeon exit
 
      ["1_Undaunted_DwemerRuins_Enterance","Undaunted.esp",475922,"ScriptedDoor","DLC01/Dungeons/Dwemer/Animated/DweSpecialForge01/DweSpecialForge01.nif"]
+
+# Placer
+A entry for placing non-npcs, this is an npc which disables and deletes itself instantly. use before a bounty decoration or Scripted to prevent items spawning on enemies or allies.
+
+> ["01_Undaunted_InvisibleNPC","Undaunted.esp",309411,"Placer"],
