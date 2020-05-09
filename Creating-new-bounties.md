@@ -9,7 +9,7 @@ Next move the 01_Undaunted_test.json file from \Data\Undaunted\Groups\disabled f
 Bounties are nested json arrays, it is suggested to use an application that understands json to edit the files. I personally use Visual Studio Code https://code.visualstudio.com/
 
 
-Example Bounty:
+## Example Bounty:
 
 [   
 [   
