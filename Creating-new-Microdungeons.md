@@ -32,8 +32,8 @@ Convert the hex to dec. Loads of tools can do this or just google it.
 
 You end up with 579829
 
-Create a bounty using this value as a scripted door:
-
+Create a bounty using this value as a scripted door, using a placer to ensure it's placed on a navmesh:
+```json
 [
     [
         ["Clear out the Bandit Cave","Skyrim.esm",0,0],
@@ -41,5 +41,6 @@ Create a bounty using this value as a scripted door:
         ["1_Undaunted_BanditCaveEnterance","Undaunted.esp",579829,"ScriptedDoor","Architecture/Farmhouse/Interior/Basement/FarmBTrapdoor02.nif"]
     ]
 ]
+```
 
 And that's it. Test out your microdungeon!
