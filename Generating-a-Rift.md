@@ -14,4 +14,4 @@ Undaunted Optional steps:
 8. Place as many 01_Undaunted_RiftBattleMarker in the instance as you want. Each will spawn a Rift marked Bounty from undaunted.
 9. Place a 1_Undaunted_RiftExit fot the exit. 
 10. Select the ground statics and build a Navmesh.
-11. Save and test.
+11. Delete the Room markers. Could do proper portals etc but this game is 9 years old. 
