@@ -1,9 +1,9 @@
 1. Collect the Undaunted Developer Book behind Vigrod's tent.
-2. Travel to an Interior cell you wich to clone.
+2. Travel to an Interior cell you wish to clone.
 3. Use the power learnt from the book. Undaunted will scan the cell and export all references to \My Games\Skyrim Special Edition\SKSE\UndauntedRift.pas in SSE Edit script format.
-4. Edit the UndauntedRift.pas so line 5 contains the name of the cell you want to create:
+4. Edit the UndauntedRift.pas so line 5 contains the name of the cell you want to create and place it in your SSE Edit Edit Scripts folder:
 
-SetElementEditValues(cell, 'EDID', '01_Undaunted_DwemerRuins01');
+`SetElementEditValues(cell, 'EDID', '01_Undaunted_DwemerRuins01');`
 
 5. Load SSE Edit and run the script on any cell in the target ESP. This tool is not limited to just adding to the Undaunted.esp.
 6. A new cell will be added to the ESP. Save the result.
